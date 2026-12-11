@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">Agustinus Kristiadi&#39;s GitHub Stats, Rank: S</title>
-        <desc id="descId">Total Stars Earned: 9129, Total Commits  (last year) : 1804, Total PRs: 349, Total Issues: 306, Contributed to (last year): 11</desc>
+        <desc id="descId">Total Stars Earned: 9129, Total Commits  (last year) : 1806, Total PRs: 349, Total Issues: 306, Contributed to (last year): 11</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 1.723343972806129;
+        stroke-dashoffset: 1.721785970683337;
       }
     }
   
